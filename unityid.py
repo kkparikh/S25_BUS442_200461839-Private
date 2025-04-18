@@ -130,19 +130,22 @@ class Ui_MainWindow(object):
         fname = self.lineEdit_fname.text().lower().strip()
         print("First Name from the UI form: ", fname)
 
+        #accept middle name
         mname = self.lineEdit_mname.text().lower().strip()
         print("Middle Name from the UI form: ", mname)
 
+        #accept last name
         lname = self.lineEdit_lname.text().lower().strip()
         print("Last Name from the UI form: ", lname)
 
-        #get the
-        fname = (fname[0])
-        manme = (mname[0])
-        lname = (lname[0:6])
+        #getting the characters for each one of them (fname, mname, lname)
+        fname = (fname[0]) #first letter
+        manme = (mname[0]) #first letter
+        lname = (lname[0:6]) #first 6 letters
 
+        #add the combination of all the fname[0], mname[0], and lname[0:6]
         unity_id = fname + manme + lname
-        print("UNITY_ID: ", unity_id)
+        print("UNITY_ID: ", unity_id) #print the final unityid
 
         self.label_5.setText(unity_id)
 
