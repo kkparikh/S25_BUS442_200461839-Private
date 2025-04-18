@@ -99,10 +99,11 @@ class Ui_MainWindow(object):
         self.pushButton_clear.setText(_translate("MainWindow", "Clear"))
         self.pushButton_exit.setText(_translate("MainWindow", "Exit"))
 
-
+    #exit the application
     def exit(self):
         application.exit()
 
+    #clear all the user input's in the application
     def clear(self):
         self.lineEdit_name.clear()
         self.lineEdit_score.clear()
