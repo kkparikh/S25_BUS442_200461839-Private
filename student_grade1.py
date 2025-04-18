@@ -113,7 +113,7 @@ class Ui_MainWindow(object):
         self.label_2.setText(_translate("MainWindow", "Letter Grade"))
         self.label_3.setText(_translate("MainWindow", "GPA"))
 
-
+        #clear the user input's in the application
     def clear(self):
         self.lineEdit_score.clear()
         self.label_grade1.clear()
@@ -125,6 +125,8 @@ class Ui_MainWindow(object):
 
     def generate(self):
         score = float(self.lineEdit_score.text())
+        
+        #if and elif statements for the grade and its corresponding GPA letter (A,B,C,D,F)
         if score >=90:
             self.label_grade1.setText("A")
             self.label_gpa.setText("4")
